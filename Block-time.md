@@ -21,3 +21,8 @@ Viacoin's block time is 24 seconds, which means that a new block is added to the
 
 The shorter block time also makes it more difficult for anyone controlling a significant portion of the network to manipulate the blockchain and keeps the network more secure. Additionally, faster block time allows more transactions to be processed in the same time frame, making Viacoin more scalable than Bitcoin.
 
+
+### FAQ: Is there competition between Litecoin, Dogecoin, and Viacoin?
+No, not really, due to Scrypt-Auxiliary-Proof-of-Work. We actually all benefit from each other 
+
+Please read: https://github.com/viacoin/viacoin/wiki/Scrypt-Auxiliary-Proof-of-Work
