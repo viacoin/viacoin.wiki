@@ -1,0 +1,12 @@
+### Scrypt Auxiliary Proof of Work
+Viacoin's Scrypt Auxiliary Proof of Work mining with Litecoin is a method that allows miners to mine both Viacoin and Litecoin simultaneously. This is accomplished by having both coins share the same hashing algorithm and difficulty settings while having different block times. The miner will mine Litecoin's block at its block time of 2.5 minutes and then switch to Viacoin's block at its block time of 24 seconds. This enables miners to maximize their hash rate across both coins, allowing them to make more money.
+
+So, Scrypt Auxiliary Proof of Work mining allows miners to increase their profits by allowing them to mine both Viacoin and Litecoin simultaneously. This is done by having both coins share the same hashing algorithm and difficulty settings but have different block times. For example, let’s say that a miner has a hash rate of 1000Mh/s. They can mine Litecoin's block at its block time of 2.5 minutes and then switch to Viacoin's block at 24 seconds. Since their hash rate is 1000Mh/s on both coins, the miner can make twice as much money with Scrypt Auxiliary Proof of Work mining than the miner would make if they were "just" mining 1 coin.
+
+Scrypt Auxiliary Proof of Work mining with Dogecoin is similar to how it works with Litecoin and Viacoin. Dogecoin shares the same hashing algorithm and difficulty settings as Litecoin and Viacoin. However, it has a block time of 1 minute. This means that a miner with a hash rate of 1000Mh/s can mine Dogecoin's blocks at its block time of 1 minute and then switch back to mining Litecoin or Viacoin's blocks. By mining both coins simultaneously, miners can maximize their hash rate across both coins and make more money.
+
+If this sounds familiar and reminds you of Dogecoin, then you're absolutely right. Dogecoin also uses Auxiliary Proof of Work!
+
+### FAQ: Is there competition between Litecoin, Dogecoin, and Viacoin?
+
+There is no competition between Viacoin, Litecoin, and Dogecoin when using Scrypt Auxiliary Proof of Work mining. All three coins share the same hashing algorithm and difficulty settings, which means miners can benefit from mining all of them simultaneously. Since each coin has a different block time, miners can switch between them to maximize their hash rate and make more money. Therefore, miners can benefit from mining all three coins simultaneously, as all three coins benefit from each other due to the Scrypt Auxiliary Proof of Work mining method.
