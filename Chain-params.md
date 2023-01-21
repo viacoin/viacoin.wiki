@@ -26,3 +26,20 @@ By contrast, if Bitcoin consensus.nPowTargetSpacing were set to 600, it would be
 
 By setting the nPowTargetSpacing to 10 * 60, Bitcoin ensures that the intervals between blocks are consistent and predictable. This makes it easier to detect deviations from the normal block time and make necessary adjustments more quickly. This helps ensure that mining difficulty is adjusted regularly to maintain network security and discourage malicious actors. By contrast, setting the nPowTargetSpacing to 600 would make it much more difficult to detect any deviations in block time due to the much larger interval between blocks. This would make it difficult for the network to make necessary adjustments as needed, leaving it vulnerable to potential attacks or other issues.
 
+
+### nSubsidyHalvingInterval
+Consensus.nSubsidyHalvingInterval refers to the amount of blocks that must be mined before the block reward is halved. This helps ensure the gradual deflation of Bitcoin and encourages miners to continue mining at a steady rate. The nSubsidyHalvingInterval helps regulate how quickly coins are created and acts as an inflation stabilizer. 
+
+For bitcoin, it is set at 210000 blocks, meaning that after every 210000 blocks, the block reward for miners is halved. This incentivizes miners to maintain a steady block production rate, even when the reward is lower, and helps stabilize Bitcoin's inflation rate.
+
+FAQ: Are bitcoin block rewards halved every 4 years?
+Yes, and no, just not exactly. The block reward is halved after every 210000 blocks, which is roughly every 4 years. However, it is important to note that the exact time frame can vary depending on the block production rate.
+
+
+Viacoin consensus.nSubsidyHalvingInterval is set to 657000 blocks because it needs to consider Viacoin's 25x faster block time than bitcoin. Since blocks are added to the Viacoin blockchain much more quickly than Bitcoin's blockchain, the nSubsidyHalvingInterval needs to be set to a higher number to ensure that the block reward is halved at a consistent rate.
+
+This helps stabilize Viacoin's inflation rate and incentivizes miners to maintain a steady block production rate even when the reward is lowered. Furthermore, the higher nSubsidyHalvingInterval ensures that the block reward is halved at a rate still suitable for, the shorter block time of Viacoin.
+
+FAQ: When does Viacoin block rewards halves?
+nSubsidyHalvingInterval * block time in seconds 
+657000 * 24 = 15768000 seconds which is roughly every 6 months. However, it is important to note that the exact time frame can vary depending on the block production rate.
