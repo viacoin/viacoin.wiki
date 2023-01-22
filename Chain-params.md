@@ -40,9 +40,10 @@ Yes, and no, just not exactly. The block reward is halved after every 210000 blo
 
 This helps stabilize Viacoin's inflation rate and incentivizes miners to maintain a steady block production rate even when the reward is lowered. Furthermore, the higher nSubsidyHalvingInterval ensures that the block reward is halved at a rate still suitable for the shorter block time of Viacoin.
 
-FAQ: When does Viacoin block rewards halves?
+**FAQ: When does Viacoin block rewards halves?**
+
 nSubsidyHalvingInterval * block time in seconds 
-657000 * 24 = 15768000 seconds which is roughly every 6 months. Yes, that's right, roughly every 6 months. However, it is important to note that the exact time frame can vary depending on the block production rate.
+657000 * 24 = 15768000 seconds which is **roughly every 6 months**. Yes, that's right, roughly every 6 months. However, it is important to note that the exact time frame can vary depending on the block production rate.
 
 Viacoin's nSubsidyHalvingInterval is set to 657000 blocks, which results in a block reward halving every 6 months. This is significantly faster than Bitcoin's nSubsidyHalvingInterval of 210000 blocks, which results in a block reward halving every 4 years. This faster halving schedule for Viacoin results in a more rapid reduction of the coin supply, leading to a lower overall inflation rate. This is beneficial for maintaining the currency's long-term value, as a lower inflation rate is likely to result in less volatility in the coin's value. 
 
