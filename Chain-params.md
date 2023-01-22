@@ -66,3 +66,8 @@ bitcoin Consensus.fPowAllowMinDifficultyBlocks = false
 viacoin Consensus.fPowAllowMinDifficultyBlocks = false
 
 Consensus.fPowAllowMinDifficultyBlocks helps regulate the difficulty of finding a new block. Setting it to false prevents blocks with low difficulty from being added to the blockchain. This helps protect the network from malicious actors who could potentially exploit the network by creating blocks with low difficulty. Setting the fPowAllowMinDifficultyBlocks to false provides an additional layer of security for the network, ensuring that the network remains secure and reliable.
+
+### fPowNoRetargeting
+Consensus.fPowNoRetargeting helps regulate the difficulty of finding a new block. Setting it to false allows for the difficulty of adjusting with each new block. This helps ensure that the difficulty of finding a new block remains at an appropriate level for the blockchain, allowing for a consistent and secure flow of blocks.
+
+Additionally, setting the fPowNoRetargeting to false helps protect the network from malicious actors who could potentially exploit the network by creating blocks at a lower difficulty. Setting this parameter to false ensures that the difficulty of finding new blocks remains appropriate, adding an additional layer of security for the network. They are both set to false for Viacoin & Bitcoin. 
