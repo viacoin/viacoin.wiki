@@ -49,3 +49,13 @@ Viacoin's nSubsidyHalvingInterval is set to 657000 blocks, which results in a bl
 
 Additionally, this faster halving schedule provides greater certainty for miners and investors regarding the coin's monetary policy, which can lead to more stability in the coin's value. Thus, Viacoin's nSubsidyHalvingInterval is better than Bitcoin's nSubsidyHalvingInterval when considering the emission/inflation rate.
 
+### nPowTargetTimespan
+nPowTargetTimespan refers to the amount of time in which a certain number of blocks should be added to the blockchain. It helps regulate the block difficulty so that blocks can be added to the blockchain consistently and predictably. The nPowTargetTimespan also ensures that the difficulty does not become too low or too high.
+
+If the difficulty were too low, the network would be vulnerable to malicious actors, and if it were too high, it would become increasingly difficult to add new blocks. By setting the nPowTargetTimespan to a specific window, the network can ensure that the difficulty remains at an appropriate level, making it possible for new blocks to be added regularly and securely.
+
+Bitcoin's consensus.nPowTargetTimespan = 14 * 24 * 60 * 60; // two weeks
+
+The 14 * 24 * 60 *60 parameter for Bitcoin's consensus.nPowTargetTimespan is set to ensure a consistent flow of new blocks. This parameter is broken down into 14 days, 24 hours, 60 minutes, and 60 seconds. Using this parameter, the network can ensure that blocks are added at a more steady rate. Additionally, it helps regulate the block difficulty so that it does not become too low or too high. This allows for a more efficient and secure flow of blocks, making it difficult for malicious actors to gain an advantage on the network.
+
+Viacoin's consensus.nPowTargetTimespan is set to 14 * 24 * 60 * 60, the same as Bitcoin's consensus.nPowTargetTimespan. This is because Viacoin has a faster block time of 24 seconds than Bitcoin's 10 minutes. To ensure that the block difficulty remains at an appropriate level while considering the faster block time, Viacoin's consensus.nPowTargetTimespan is set to the same as Bitcoin's.
