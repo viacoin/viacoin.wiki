@@ -62,6 +62,7 @@ Viacoin's consensus.nPowTargetTimespan is set to 14 * 24 * 60 * 60, the same as 
 
 ### fPowAllowMinDifficultyBlocks
 bitcoin Consensus.fPowAllowMinDifficultyBlocks = false
+
 viacoin Consensus.fPowAllowMinDifficultyBlocks = false
 
 Consensus.fPowAllowMinDifficultyBlocks helps regulate the difficulty of finding a new block. Setting it to false prevents blocks with low difficulty from being added to the blockchain. This helps protect the network from malicious actors who could potentially exploit the network by creating blocks with low difficulty. Setting the fPowAllowMinDifficultyBlocks to false provides an additional layer of security for the network, ensuring that the network remains secure and reliable.
