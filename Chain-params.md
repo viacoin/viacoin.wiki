@@ -1,8 +1,8 @@
-Bitcoin block time is 10 minutes
+**Bitcoin block time is 10 minutes**
 consensus.nPowTargetTimespan = 14 * 24 * 60 * 60; // two weeks
 consensus.nPowTargetSpacing = 10 * 60;
 
-Viacoin block time is 24 seconds
+**Viacoin block time is 24 seconds**
 Viacoin consensus.nPowTargetSpacing = 1 * 24;
 What should be the consensus.nPowTargetTimespan?
 
@@ -36,10 +36,15 @@ FAQ: Are bitcoin block rewards halved every 4 years?
 Yes, and no, just not exactly. The block reward is halved after every 210000 blocks, which is roughly every 4 years. However, it is important to note that the exact time frame can vary depending on the block production rate.
 
 
-Viacoin consensus.nSubsidyHalvingInterval is set to 657000 blocks because it needs to consider Viacoin's 25x faster block time than bitcoin. Since blocks are added to the Viacoin blockchain much more quickly than Bitcoin's blockchain, the nSubsidyHalvingInterval needs to be set to a higher number to ensure that the block reward is halved at a consistent rate.
+**Viacoin consensus.nSubsidyHalvingInterval** is set to **657000** blocks because it needs to consider **Viacoin's 25x faster** block time **than bitcoin**. Since blocks are added to the Viacoin blockchain much more quickly than Bitcoin's blockchain, the nSubsidyHalvingInterval needs to be set to a higher number to ensure that the block reward is halved at a consistent rate.
 
-This helps stabilize Viacoin's inflation rate and incentivizes miners to maintain a steady block production rate even when the reward is lowered. Furthermore, the higher nSubsidyHalvingInterval ensures that the block reward is halved at a rate still suitable for, the shorter block time of Viacoin.
+This helps stabilize Viacoin's inflation rate and incentivizes miners to maintain a steady block production rate even when the reward is lowered. Furthermore, the higher nSubsidyHalvingInterval ensures that the block reward is halved at a rate still suitable for the shorter block time of Viacoin.
 
 FAQ: When does Viacoin block rewards halves?
 nSubsidyHalvingInterval * block time in seconds 
-657000 * 24 = 15768000 seconds which is roughly every 6 months. However, it is important to note that the exact time frame can vary depending on the block production rate.
+657000 * 24 = 15768000 seconds which is roughly every 6 months. Yes, that's right, roughly every 6 months. However, it is important to note that the exact time frame can vary depending on the block production rate.
+
+Viacoin's nSubsidyHalvingInterval is set to 657000 blocks, which results in a block reward halving every 6 months. This is significantly faster than Bitcoin's nSubsidyHalvingInterval of 210000 blocks, which results in a block reward halving every 4 years. This faster halving schedule for Viacoin results in a more rapid reduction of the coin supply, leading to a lower overall inflation rate. This is beneficial for maintaining the currency's long-term value, as a lower inflation rate is likely to result in less volatility in the coin's value. 
+
+Additionally, this faster halving schedule provides greater certainty for miners and investors regarding the coin's monetary policy, which can lead to more stability in the coin's value. Thus, Viacoin's nSubsidyHalvingInterval is better than Bitcoin's nSubsidyHalvingInterval when considering the emission/inflation rate.
+
