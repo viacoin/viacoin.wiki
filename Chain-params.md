@@ -70,4 +70,30 @@ Consensus.fPowAllowMinDifficultyBlocks helps regulate the difficulty of finding 
 ### fPowNoRetargeting
 Consensus.fPowNoRetargeting helps regulate the difficulty of finding a new block. Setting it to false allows for the difficulty of adjusting with each new block. This helps ensure that the difficulty of finding a new block remains at an appropriate level for the blockchain, allowing for a consistent and secure flow of blocks.
 
-Additionally, setting the fPowNoRetargeting to false helps protect the network from malicious actors who could potentially exploit the network by creating blocks at a lower difficulty. Setting this parameter to false ensures that the difficulty of finding new blocks remains appropriate, adding an additional layer of security for the network. They are both set to false for Viacoin & Bitcoin. 
+Additionally, setting the fPowNoRetargeting to false helps protect the network from malicious actors who could potentially exploit the network by creating blocks at a lower difficulty. Setting this parameter to false ensures that the difficulty of finding new blocks remains appropriate, adding an additional layer of security for the network. They are both set to false for Viacoin & Bitcoin.
+
+### nRuleChangeActivationThreshold
+Consensus.nRuleChangeActivationThreshold is a parameter defined in the Bitcoin Core and Viacoin Core source code, which defines the minimum number of blocks that must be mined before a new rule can take effect. This parameter is a key component of the consensus mechanism for distributed ledger systems, such as Bitcoin and Viacoin, which allows them to manage the rules of the network amongst all its stakeholders. Essentially, the network must reach a consensus by having a majority of the miners agree to a new rule before it can be activated and enforced across the network. 
+
+This ensures that the network remains secure and that only changes with consensus can be made, preventing invalid transactions and other fraudulent activity by setting the nRuleChangeActivationThreshold parameter, essentially setting a minimum amount of confirmation that must take place before a new rule can come into effect.
+
+Viacoin's consensus.nRuleChangeActivationThreshold is set to 8100, while Bitcoin's is set to 1815, because they need to consider their different block times. The nRuleChangeActivationThreshold helps regulate how quickly a new rule can be applied. Because Viacoin has a much faster block time (24 seconds) compared to Bitcoin (10 minutes), it needs a higher nRuleChangeActivationThreshold to ensure that the network reaches a consensus and that the new rule is securely enforced. This is why Viacoin's nRuleChangeActivationThreshold is set to 8100, while Bitcoin's is set to 1815.
+
+The Consensus.nRuleChangeActivationThreshold is a parameter of Bitcoin Core’s consensus rules that acts as a minimum support requirement for a soft fork to be activated. Specifically, it is the number of blocks out of the last 2016 blocks, after which the new consensus rules will be enforced if the support (measured as the proportion of blocks signaling support to those signaling non-support) is greater than the threshold (~95%). The soft fork will not be activated if the support is less than the threshold. This mechanism is designed to ensure that a new soft fork consensus rule is only activated when there is strong consensus among miners and discourages miners from gaming the process.
+
+Bitcoin consensus.nRuleChangeActivationThreshold = 1815
+The formula for calculating the Consensus.nRuleChangeActivationThreshold is as follows: 
+Consensus.nRuleChangeActivationThreshold = ceiling(2016 * 0.95)
+
+Where 0.95 is the activation threshold (~95%), and 2016 is the number of blocks in a period. 
+Therefore, Consensus.nRuleChangeActivationThreshold = 1815
+
+You may wonder where the "2016" blocks come from. It comes from the "nMinerConfirmationWindow"
+
+Now the Consensus.nRuleChangeActivationThreshold is a parameter of Viacoin Core’s consensus rules that acts as a minimum support requirement for a soft fork to be activated. Specifically, it is the number of blocks out of the last 8064 blocks, after which the new consensus rules will be enforced if the support (measured as the proportion of blocks signaling support to those signaling non-support) is greater than the threshold (~75%). The soft fork will not be activated if the support is less than the threshold. This mechanism is designed to ensure that a new soft fork consensus rule is only activated when there is strong consensus among miners and discourages miners from gaming the process.
+
+For Viacoin, the "8064" blocks also come from the nMinerConfirmationWindow, which is set to 8064.
+
+Viacoin consensus.nRuleChangeActivationThreshold = 8100
+The formula for calculating the Consensus.nRuleChangeActivationThreshold is as follows: 
+Consensus.nRuleChangeActivationThreshold = ceiling(10800 * 0.75)
