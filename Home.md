@@ -9,13 +9,19 @@ Additionally, its mining difficulty is adjusted with a Kimotos Gravity Well algo
 
 ***
 ### Why this wiki? 
-This wiki was established in 2023 and serves as a resource for developers interested in learning about Viacoin and related blockchains such as Litecoin and Dogecoin since we have a lot in common. There is technical documentation available.
+This wiki was established in 2023 and will serve as a resource for developers interested in learning about Viacoin and related blockchains such as Litecoin and Dogecoin since we have a lot in common. There is technical documentation available.
 
-The idea to build this wiki was prompted by the widespread lack of technical knowledge among investors and programmers. The purpose of this wiki is to demonstrate the genuine craftsmanship behind it and to serve as our own documentation.
+The widespread lack of technical knowledge among investors and programmers prompted the building of this wiki. This wiki's purpose is to demonstrate its genuine craftsmanship and serve as our own documentation.
 
-I've chosen to take the initiative since I've come to the conclusion that no one will put more effort into writing better documentation than myself. - Romano
+I decided to take the initiative to produce this documentation because, in 2016, I became frustrated with the lack of technical documentation for Bitcoin and comparable UTXO blockchains.
 
-This will be a useful wiki for people interested in learning about Bitcoin, even if you consider yourself a "bitcoin maximalist" since I will also cover for Bitcoin Core code.
+There are a few books with abstract explanations but nothing that is actually technical and recorded. I've chosen to do it myself after 6 years of waiting. Many individuals, I believe, are unwilling to write and record everything.
+
+Even Bitcoin Improvement Protocols are written and abstracted in such a manner that only a few thousand individuals comprehend them.
+
+ However, Bitcoin & Viacoin will never be finished, and understanding the code will be impossible since a new change for bitcoin is made every day. 
+
+This will be a useful wiki for people interested in learning about Bitcoin, even if you consider yourself a "bitcoin maximalist" since I will also cover Bitcoin Core code.
 
 ***
 
