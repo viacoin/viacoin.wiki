@@ -1,10 +1,8 @@
-**Bitcoin block time is 10 minutes**
-consensus.nPowTargetTimespan = 14 * 24 * 60 * 60; // two weeks
-consensus.nPowTargetSpacing = 10 * 60;
+Bitcoin block time is 10 minutes
+Viacoin block time is 24 seconds
 
-**Viacoin block time is 24 seconds**
-Viacoin consensus.nPowTargetSpacing = 1 * 24;
-What should be the consensus.nPowTargetTimespan?
+Bitcoin maximum supply: 21000000
+Viacoin maximum supply: 23174755
 
 
 ### nPowTargetSpacing
