@@ -15,6 +15,8 @@ The idea to build this wiki was prompted by the widespread lack of technical kno
 
 I've chosen to take the initiative since I've come to the conclusion that no one will put more effort into writing better documentation than myself. - Romano
 
+This will be a useful wiki for people interested in learning about Bitcoin, even if you consider yourself a "bitcoin maximalist" since I will also cover for Bitcoin Core code.
+
 ***
 
 ### Viacoin improvement plans 
